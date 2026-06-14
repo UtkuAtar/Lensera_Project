@@ -1,0 +1,38 @@
+# Python virtual environments & caching
+venv/
+.venv/
+env/
+agroenv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Flutter/Dart build and tool files
+agriscanner/.dart_tool/
+agriscanner/.flutter-plugins
+agriscanner/.flutter-plugins-dependencies
+agriscanner/build/
+agriscanner/.pub-cache/
+agriscanner/.pub/
+agriscanner/android/app/debug
+agriscanner/android/app/profile
+agriscanner/android/app/release
+agriscanner/ios/Pods/
+agriscanner/ios/.symlinks/
+agriscanner/ios/Flutter/Flutter.framework
+agriscanner/ios/Flutter/Flutter.podspec
+
+# OS files
+.DS_Store
+*.log
+
+# Python training datasets and large outputs
+**/dataset/
+**/dataset_prepared/
+**/dataset_raw/
+**/outputs/
+*.h5
+*.keras
+*.tflite
+!agriscanner/assets/models/*.tflite # Do NOT ignore final deployed TFLite models in Flutter assets
+

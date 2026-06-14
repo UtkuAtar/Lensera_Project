@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "38023614090",
+    "project_id": "lensera-fcb2f",
+    "storage_bucket": "lensera-fcb2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38023614090:android:7e15bcdd7967d70fd5a773",
+        "android_client_info": {
+          "package_name": "com.example.agriscanner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "38023614090-ka10vhl39a7594b8vjttsddij60iblar.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeBs6xVOPPnWM0m15T4KF56RCzmQ-VoP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "38023614090-ka10vhl39a7594b8vjttsddij60iblar.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "38023614090-gfqp7ebhq3j1fpr50gql022dfleo3j2v.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.agriscanner"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
